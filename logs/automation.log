@@ -1,0 +1,33 @@
+22:43:47.510 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml
+
+22:43:55.395 [main] INFO  org.testcases.TC01_RegistrationTest - *** Starting TC01_RegistrationTest ***
+22:43:55.554 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on My Account link
+22:43:56.169 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on Register link
+22:43:56.172 [main] INFO  org.testcases.TC01_RegistrationTest - Providing customer details...
+22:57:21.575 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml
+
+22:57:27.695 [main] INFO  org.testcases.TC01_RegistrationTest - *** Starting TC01_RegistrationTest ***
+22:57:27.843 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on My Account link
+22:57:28.451 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on Register link
+22:57:28.453 [main] INFO  org.testcases.TC01_RegistrationTest - Providing customer details...
+22:57:30.060 [main] INFO  org.testcases.TC01_RegistrationTest - *** Finished TC01_RegistrationTest ***
+23:04:36.709 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml"
+23:04:36.915 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml
+
+23:04:43.131 [main] INFO  org.testcases.TC01_RegistrationTest - *** Starting TC01_RegistrationTest ***
+23:04:43.270 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on My Account link
+23:04:43.841 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on Register link
+23:04:43.842 [main] INFO  org.testcases.TC01_RegistrationTest - Providing customer details...
+23:04:44.438 [main] INFO  org.testcases.TC01_RegistrationTest - *** Finished TC01_RegistrationTest ***
+23:06:04.294 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml"
+23:06:04.495 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\10849749\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml
+
+23:06:10.536 [main] INFO  org.testcases.TC01_RegistrationTest - *** Starting TC01_RegistrationTest ***
+23:06:10.697 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on My Account link
+23:06:11.454 [main] INFO  org.testcases.TC01_RegistrationTest - Clicked on Register link
+23:06:11.459 [main] INFO  org.testcases.TC01_RegistrationTest - Providing customer details...
+23:06:12.260 [main] INFO  org.testcases.TC01_RegistrationTest - *** Finished TC01_RegistrationTest ***
